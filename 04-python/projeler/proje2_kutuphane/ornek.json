@@ -1,0 +1,8 @@
+{
+    "kitaplar": [
+        {"ad": "Sefiller", "yazar": "Victor Hugo", "isbn": "1001", "adet": 3, "mevcut": 3},
+        {"ad": "Suc ve Ceza", "yazar": "Dostoyevski", "isbn": "1002", "adet": 2, "mevcut": 2},
+        {"ad": "Kurk Mantolu Madonna", "yazar": "Sabahattin Ali", "isbn": "1003", "adet": 1, "mevcut": 1}
+    ],
+    "oduncler": []
+}

@@ -1,0 +1,4 @@
+Bugün okulda takım toplantısı vardı. Bu yıl takım olarak iki yarışmaya katılmayı düşünüyoruz.
+Ben yazılım tarafında olacağım ve önce Python projelerini bitirmem gerekiyor.
+Hocamız projeleri GitHub'a yüklememizi söyledi. Bu hafta iki projeyi bitirdim, kalanları da hafta sonu yapacağım.
+Toplantıdan sonra bütün takım kantine gitti. Yarın tekrar toplanacak mıyız bilmiyorum, grupta yazarlar herhalde.

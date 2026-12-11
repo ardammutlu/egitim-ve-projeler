@@ -1,0 +1,10 @@
+Islem: Sifreleme
+Giris dosyasi: orijinal.txt
+Cikis dosyasi: sifrelenmis.txt
+Sure: 4.229199839755893e-05 saniye
+------------------------------
+Islem: Sifre Cozme
+Giris dosyasi: sifrelenmis.txt
+Cikis dosyasi: cozulen.txt
+Sure: 3.724999987753108e-05 saniye
+------------------------------

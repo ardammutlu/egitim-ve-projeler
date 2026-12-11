@@ -1,0 +1,16 @@
+ISLEM RAPORU
+Kaynak: ornek_metin.txt
+
+Toplam kelime sayisi: 52
+En sik kullanilan kelime: takım (3 kez)
+Cumle sayisi: 7
+Ortalama kelime uzunlugu: 6.5
+
+Aranan kelime: takım
+Eslesme sayisi: 3
+Yeni kelime: ekip
+Degistirilen kelime sayisi: 3
+
+Analiz suresi: 3.2916999771259725e-05 saniye
+Arama suresi: 1.2958997103851289e-05 saniye
+Degistirme suresi: 1.8291000742465258e-05 saniye
